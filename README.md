@@ -11,7 +11,7 @@
 
 
 ![Platform](https://img.shields.io/badge/Platform-Windows-blue)
-![Version](https://img.shields.io/badge/Version-v0-orange)
+![Version](https://img.shields.io/badge/Version-v1.0.2-orange)
 ![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
 ![Language](https://img.shields.io/badge/Language-Delphi-red)
 ![Amiga](https://img.shields.io/badge/AMIGA-Retro%20Gaming-purple)
