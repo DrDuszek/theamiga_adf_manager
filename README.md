@@ -89,6 +89,14 @@ Zaimportuj plik XML DAT, aby ułatwić identyfikację
 gier i weryfikację dyskietek.
 
 Import bazy można uruchomić skrótem Ctrl + I.
+## 📥 Baza danych TOSEC
+
+Oficjalne bazy danych TOSEC można pobrać ze strony:
+
+🔗 [TOSEC – The Old School Emulation Center](https://www.tosecdev.org/)
+
+Baza TOSEC pomaga identyfikować obrazy dyskietek ADF,
+porządkować gry wielodyskietkowe i tworzyć playlisty M3U.
 
 ### 4. Weryfikacja dyskietek
 
