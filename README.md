@@ -1,7 +1,6 @@
 
 <p align="center">
-  <img src="theamiga-adf-manager.png" width="350"
-       alt="TheAmiga ADF Manager">
+  <img src="./disk.png" width="500" alt="TheAmiga ADF Manager">
 </p>
 
 <h1 align="center">TheAmiga ADF Manager</h1>
